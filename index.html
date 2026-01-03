@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class=" container-fluid sticky-top bg-light">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a href="#" class="navbar-brand">
+                    <strong>Event<span class="text-danger">ora</span></strong>
+                </a>
+                <button class=" navbar-toggler" data-bs-target="#myNav" data-bs-toggle="collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class=" collapse navbar-collapse" id="myNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a href="" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link">Packages</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#more" data-bs-toggle="offcanvas" class="nav-link">More</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!--Offcanvas Starts-->
+    <div class=" offcanvas offcanvas-end " id="more" data-bs-backdrop="static">
+        <div class=" offcanvas-header">
+            <h2>Follow For More</h2>
+            <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <!-- Navigation Links -->
+            <h6 class="fw-bold mb-3">Navigation</h6>
+            <ul class="list-unstyled">
+                <li><a href="#" class="d-block mb-2 text-decoration-none text-dark"><i
+                            class="bi bi-house-door me-2"></i> Home</a></li>
+                <li><a href="#" class="d-block mb-2 text-decoration-none text-dark"><i
+                            class="bi bi-info-circle me-2"></i> About</a></li>
+                <li><a href="#" class="d-block mb-2 text-decoration-none text-dark"><i class="bi bi-gear me-2"></i>
+                        Services</a></li>
+                <li><a href="#" class="d-block mb-2 text-decoration-none text-dark"><i class="bi bi-gift me-2"></i>
+                        Packages</a></li>
+                <li><a href="#" class="d-block text-decoration-none text-dark"><i class="bi bi-telephone me-2"></i>
+                        Contact</a></li>
+            </ul>
+
+            <hr>
+
+            <!-- Quick Actions -->
+            <h6 class="fw-bold mb-3">Quick Actions</h6>
+            <ul class="list-unstyled">
+                <li><a href="#" class="d-block mb-2 text-decoration-none text-dark"><i
+                            class="bi bi-calendar-check me-2"></i> Book an Event</a></li>
+                <li><a href="#" class="d-block mb-2 text-decoration-none text-dark"><i class="bi bi-chat-dots me-2"></i>
+                        Send Enquiry</a></li>
+                <li><a href="#" class="d-block text-decoration-none text-dark"><i class="bi bi-people me-2"></i> Join as
+                        Vendor</a></li>
+            </ul>
+
+            <hr>
+
+            <!-- Contact Info -->
+            <h6 class="fw-bold mb-2">Contact Us</h6>
+            <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i> +91 88855 00279</p>
+            <p class="mb-3"><i class="bi bi-envelope-fill me-2"></i> info@eventora.com</p>
+
+            <!-- Social icons -->
+            <div class="mt-3">
+                <a href="#" class="text-dark fs-5 me-3"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-dark fs-5 me-3"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-dark fs-5 me-3"><i class="bi bi-youtube"></i></a>
+                <a href="#" class="text-dark fs-5"><i class="bi bi-whatsapp"></i></a>
+            </div>
+
+        </div>
+    </div>
+    <!--Offcanvas Ended-->
+
+    <section class="container-fluid p-0">
+        <div class="carousel slide" data-bs-ride="carousel" id="mainSlider">
+
+            <div class="carousel-indicators">
+                <button data-bs-target="#mainSlider" data-bs-slide-to="0" class="active"></button>
+                <button data-bs-target="#mainSlider" data-bs-slide-to="1"></button>
+                <button data-bs-target="#mainSlider" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="banner1">
+                        <h2 data-aos="fade-up" data-aos-duration="1000">We Create Unforgettable Moments</h2>
+                        <p data-aos="fade-up" data-aos-duration="2000">Crafting events with creativity, passion, and
+                            perfection.</p>
+                        <button data-aos="fade-up" data-aos-duration="3000">Plan Your Event</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="banner2">
+                        <h2>Turning Your Vision Into Reality</h2>
+                        <p>From weddings to corporate events — we bring your ideas to life.</p>
+                        <button>Explore Services</button>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="banner3">
+                        <h2>Professional Event Management You Can Trust</h2>
+                        <p>Seamless planning, flawless execution, and stunning experiences.</p>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" data-bs-target="#mainSlider" data-bs-slide="prev">
+                <span class=" carousel-control-prev-icon"></span>
+            </button>
+            <button class=" carousel-control-next" data-bs-target="#mainSlider" data-bs-slide="next">
+                <span class=" carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section class="py-5 over">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">About Us</h2>
+            <p class="text-center mx-auto mb-5" style="max-width:800px;">
+                At <strong>Eventora</strong>, we believe every event is a moment that deserves to be
+                celebrated beautifully. With creativity, passion, and precision, we curate events that
+                leave lasting impressions.
+            </p>
+
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="3000">
+                    <img src="assets/about.avif" class="img-fluid rounded shadow" alt="">
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="3000">
+                    <h4 class="fw-bold mb-3">Our <span class="text-danger">Story</span></h4>
+                    <p>
+                        Founded with a vision to transform celebrations into unforgettable experiences,
+                        Eventora began as a small team of passionate planners. Today, we are one of the
+                        most trusted names in event management, delivering excellence in weddings,
+                        corporate events, birthdays, and entertainment shows.
+                    </p>
+                    <ul>
+                        <li>Creative Concepts & Modern Décor</li>
+                        <li>Professional Execution</li>
+                        <li>Stress-Free Planning Experience</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-6">
+                    <div class="p-4 rounded shadow-sm bg-white">
+                        <h4 class="fw-bold mb-2">Our Mission</h4>
+                        <p>
+                            To deliver high-quality, innovative, and stress-free event solutions
+                            that exceed client expectations and create unforgettable memories.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-4 rounded shadow-sm bg-white">
+                        <h4 class="fw-bold mb-2">Our Vision</h4>
+                        <p>
+                            To become the leading event management brand known for creativity,
+                            professionalism, and exceptional customer satisfaction.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Makes Us Unique -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">What Makes Us Unique</h2>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 h">
+                    <div class="icon-box text-center shadow-sm h-100">
+                        <h5 class="fw-bold mb-2">Creative & Custom Themes</h5>
+                        <p>We design events that reflect your personality and style.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="icon-box text-center shadow-sm h-100">
+                        <h5 class="fw-bold mb-2">End-to-End Management</h5>
+                        <p>From planning to execution — we handle it all.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="icon-box text-center shadow-sm h-100">
+                        <h5 class="fw-bold mb-2">Professional Team</h5>
+                        <p>Experienced planners, designers, and coordinators.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Our Achievements</h2>
+
+            <div class="row text-center g-4">
+                <div class="col-md-3">
+                    <h3 class="fw-bold">500+</h3>
+                    <p>Events Organized</p>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="fw-bold">300+</h3>
+                    <p>Weddings</p>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="fw-bold">200+</h3>
+                    <p>Corporate Events</p>
+                </div>
+                <div class="col-md-3">
+                    <h3 class="fw-bold">100%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Our Team</h2>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100">
+                        <img src="images/team/team1.jpg" class="card-img-top" alt="">
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold">Rahul Sharma</h5>
+                            <p class="text-muted">Chief Event Planner</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100">
+                        <img src="images/team/team2.jpg" class="card-img-top" alt="">
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold">Neha Verma</h5>
+                            <p class="text-muted">Creative Director</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100">
+                        <img src="images/team/team3.jpg" class="card-img-top" alt="">
+                        <div class="card-body text-center">
+                            <h5 class="fw-bold">Arjun Patel</h5>
+                            <p class="text-muted">Production Manager</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Know More Modal Starts Here-->
+
+    <div class="modal modal-lg fade" id="knowmore" data-bs-backdrop="static">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="fw-bold mb-3">About This Service</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        We provide end-to-end event management to make your occasion seamless, stress-free,
+                        and unforgettable. Our team handles all planning, coordination, and execution while
+                        ensuring high quality, timely delivery, and a smooth event experience.
+                    </p>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <h6 class="fw-bold mt-4">What’s Included</h6>
+                            <ul class="mb-3">
+                                <li>Complete event setup & coordination</li>
+                                <li>Professional décor and theme styling</li>
+                                <li>Vendor & logistics management</li>
+                                <li>Music, lighting & technical arrangements</li>
+                                <li>Photography / videography support</li>
+                                <li>On-day supervision by our event experts</li>
+                            </ul>
+
+                        </div>
+                        <div class="col-lg-6">
+
+                            <h6 class="fw-bold mt-4">Why Choose Us</h6>
+                            <ul class="mb-3">
+                                <li>Experienced and dedicated event professionals</li>
+                                <li>Customized themes and décor options</li>
+                                <li>High-quality execution at affordable pricing</li>
+                                <li>Transparent communication & timely delivery</li>
+                                <li>100% customer satisfaction guarantee</li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                    <h6 class="fw-bold mt-4">Need a Custom Plan?</h6>
+                    <p class="mb-0">
+                        We can customize this service based on your budget, theme, and requirements.
+                        <strong>Contact us today to get a personalized quote!</strong>
+                    </p>
+                </div>
+                <div class="modal-footer"></div>
+            </div>
+        </div>
+    </div>
+
+    <!--Know More Modal Ended Here-->
+
+    <section class=" container-fluid py-5 bg-light text-center">
+        <h2>Our Services</h2>
+        <p>At Eventora, we deliver end-to-end event planning solutions with creativity, precision, and perfection.</p>
+        <p>Whether you’re planning a grand celebration or an intimate gathering, our expert team ensures every detail is
+            beautifully crafted.</p>
+
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <!-- Service Card 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/services/wedding.webp" class="card-img-top" alt="Wedding Planning">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Wedding Planning</h5>
+                            <p class="card-text">
+                                Elegant décor, seamless coordination, and complete wedding management for your
+                                special day.
+                            </p>
+                            <a href="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/services/corporate.png" class="card-img-top" alt="Corporate Events">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Corporate Events</h5>
+                            <p class="card-text">
+                                Conferences, product launches, seminars, annual meets, and brand events.
+                            </p>
+                            <a href="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/services/birthday.webp" class="card-img-top" alt="Birthday Parties">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Birthday Parties</h5>
+                            <p class="card-text">
+                                Fun, creative and memorable birthday celebrations for all age groups.
+                            </p>
+                            <a href="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/services/concert.jpg" class="card-img-top" alt="Live Concerts">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Live Concerts</h5>
+                            <p class="card-text">
+                                Concert setups, artist management, stage production & sound engineering.
+                            </p>
+                            <a href="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/services/destination.jpg" class="card-img-top" alt="Destination Events">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Destination Events</h5>
+                            <p class="card-text">
+                                Luxury destination weddings & events with end-to-end planning & logistics.
+                            </p>
+                            <a href="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/services/decor.jpg" class="card-img-top" alt="Event Decor">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Event Decor</h5>
+                            <p class="card-text">
+                                Beautiful décor themes including floral, traditional, modern, and custom styling.
+                            </p>
+                            <a href="#knowmore" data-bs-toggle="modal" class="btn btn-primary">Know More</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!--Booking Form Modal Starts-->
+    <div class="modal fade" id="booking" data-bs-backdrop="static">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5>Booking Form</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>you are one step away for making your event fantastic. </p>
+                    <form action="">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <div class=" form-floating mb-3">
+                                    <input type="text" placeholder="" class="form-control">
+                                    <label for="">Name</label>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+
+                                <div class=" form-floating mb-3">
+                                    <input type="text" placeholder="" class="form-control">
+                                    <label for="">Email Address</label>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <div class=" form-floating mb-3">
+                                    <input type="text" placeholder="" class="form-control">
+                                    <label for="">Mobile Number</label>
+                                </div>
+                            </div>
+                            <div class="col-lg-6">
+                                <label for="">Event Date</label>
+                                <input type="date" class="form-control mb-3" name="" id="">
+                            </div>
+                        </div>
+
+
+                        <select name="" id="" class="form-select mb-3">
+                            <option value="" hidden>Choose Service</option>
+                            <option value="">Wedding Planning</option>
+                            <option value="">Corporate Events</option>
+                            <option value="">Birthday Parties</option>
+                            <option value="">Live Concerts</option>
+                            <option value="">Destination Events</option>
+                            <option value="">Event Decor</option>
+                        </select>
+                        <input type="submit" class="form-control mb-3" name="" id="">
+                    </form>
+                </div>
+                <div class="modal-footer"></div>
+            </div>
+        </div>
+    </div>
+    <!--Booking Form Modal Ended-->
+
+
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Our Event Packages</h2>
+                <p class="text-muted">Choose from our carefully crafted packages designed for every occasion and budget.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Package 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/packages/basic.jpg" class="card-img-top" alt="Basic Event Package">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Basic Event Package</h5>
+                            <p class="card-text text-muted">
+                                Perfect for small gatherings and intimate events. Includes basic décor, event setup,
+                                and on-day coordination.
+                            </p>
+                            <ul class="list-unstyled">
+                                <li>✔ Venue Coordination</li>
+                                <li>✔ Basic Décor Setup</li>
+                                <li>✔ Music & Lighting Support</li>
+                                <li>✔ Event Supervision</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <h6 class="fw-bold mb-3">Starting from ₹14,999</h6>
+                            <a href="#booking" data-bs-toggle="modal" class="btn btn-primary w-100">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/packages/premium.jpeg" class="card-img-top" alt="Premium Event Package">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Premium Event Package</h5>
+                            <p class="card-text text-muted">
+                                Ideal for birthdays, engagements, and corporate events with premium styling
+                                and professional management.
+                            </p>
+                            <ul class="list-unstyled">
+                                <li>✔ Theme-based Décor</li>
+                                <li>✔ Sound & Lighting System</li>
+                                <li>✔ Photographer Included</li>
+                                <li>✔ Full Event Coordination</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <h6 class="fw-bold mb-3">Starting from ₹29,999</h6>
+                            <a href="#booking" data-bs-toggle="modal" class="btn btn-primary w-100">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/packages/luxury.jpg" class="card-img-top" alt="Luxury Event Package">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Luxury Event Package</h5>
+                            <p class="card-text text-muted">
+                                Designed for weddings, receptions, and large functions with high-end décor,
+                                entertainment, and complete event management.
+                            </p>
+                            <ul class="list-unstyled">
+                                <li>✔ Premium Decoration</li>
+                                <li>✔ Live Entertainment</li>
+                                <li>✔ Catering Coordination</li>
+                                <li>✔ Dedicated Event Manager</li>
+                            </ul>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <h6 class="fw-bold mb-3">Starting from ₹59,999</h6>
+                            <a href="#booking" data-bs-toggle="modal" class="btn btn-primary w-100">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+
+                    <h2 class="fw-bold mb-3">🌟 Custom Packages Available</h2>
+                    <p class="text-muted mb-4">
+                        Don’t see what you’re looking for? We build fully customized packages
+                        based on your theme, budget, and event type.
+                    </p>
+
+                    <ul class="list-unstyled mb-4 text-start mx-auto" style="max-width: 450px;">
+                        <li>✔ Décor only</li>
+                        <li>✔ Coordination only</li>
+                        <li>✔ Photography-only packages</li>
+                        <li>✔ Luxury theme packages</li>
+                        <li>✔ Celebrity / Artist management</li>
+                    </ul>
+
+                    <h5 class="fw-bold mb-3">💬 Need a Personalized Quote?</h5>
+                    <p class="text-muted mb-4">
+                        We’ll create a tailored package based on your requirements.
+                    </p>
+
+                    <a href="contact.html" class="btn btn-primary btn-lg px-4">
+                        📞 Contact Us Today
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+
+            <div class="row mb-4 text-center">
+                <h2 class="fw-bold">Contact Us</h2>
+                <p class="text-muted">Have questions or want to book an event? We’re here to help!</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <div class="p-4 shadow-sm h-100 rounded">
+                        <h5 class="fw-bold mb-3">Get In Touch</h5>
+
+                        <p class="mb-2">
+                            <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+                            Hyderabad, India
+                        </p>
+
+                        <p class="mb-2">
+                            <i class="bi bi-telephone-fill text-primary me-2"></i>
+                            +91 88855 00279
+                        </p>
+
+                        <p class="mb-3">
+                            <i class="bi bi-envelope-fill text-primary me-2"></i>
+                            info@eventora.com
+                        </p>
+
+                        <h6 class="fw-bold mt-3">Follow Us</h6>
+                        <div class="mt-2">
+                            <a href="#" class="text-dark fs-5 me-3"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="text-dark fs-5 me-3"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="text-dark fs-5 me-3"><i class="bi bi-youtube"></i></a>
+                            <a href="#" class="text-dark fs-5"><i class="bi bi-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <div class="p-4 shadow-sm rounded h-100">
+                        <h5 class="fw-bold mb-3">Send Us a Message</h5>
+
+                        <form>
+
+                            <div class="row g-3">
+
+                                <!-- Name -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" placeholder="Enter your name">
+                                </div>
+
+                                <!-- Email -->
+                                <div class="col-md-6">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" placeholder="Enter your email">
+                                </div>
+
+                                <!-- Phone -->
+                                <div class="col-md-12">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="text" class="form-control" placeholder="Enter phone number">
+                                </div>
+
+                                <!-- Message -->
+                                <div class="col-md-12">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" rows="4"
+                                        placeholder="How can we help you?"></textarea>
+                                </div>
+
+                            </div>
+
+                            <button class="btn btn-primary mt-3 px-4" type="submit">
+                                Send Message
+                            </button>
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="text-bg-dark  pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+
+                <!-- Brand -->
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold">Event<span class="text-danger">ora</span></h4>
+                    <p class="">
+                        We create unforgettable events with perfect planning, beautiful décor,
+                        and complete coordination. Your celebration, our expertise!
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2 mb-4">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class=" text-decoration-none d-block mb-2">Home</a></li>
+                        <li><a href="#" class=" text-decoration-none d-block mb-2">About</a></li>
+                        <li><a href="#" class=" text-decoration-none d-block mb-2">Services</a></li>
+                        <li><a href="#" class=" text-decoration-none d-block mb-2">Packages</a></li>
+                        <li><a href="#" class=" text-decoration-none d-block">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">Our Services</h6>
+                    <ul class="list-unstyled">
+                        <li class=" mb-2">Wedding Planning</li>
+                        <li class=" mb-2">Birthday Events</li>
+                        <li class=" mb-2">Corporate Events</li>
+                        <li class=" mb-2">Decoration Services</li>
+                        <li class="">Photography & Videography</li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-md-3 mb-4">
+                    <h6 class="fw-bold mb-3">Contact Us</h6>
+                    <p class=" mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Hyderabad, India</p>
+                    <p class=" mb-1"><i class="bi bi-telephone-fill me-2"></i>+91 88855 00279</p>
+                    <p class=" mb-3"><i class="bi bi-envelope-fill me-2"></i>info@eventora.com</p>
+
+                    <div>
+                        <a href="#" class="text-light me-3 fs-5"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-light me-3 fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-light me-3 fs-5"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="text-light fs-5"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary">
+
+            <div class="text-center">
+                <p class="mb-0 ">
+                    © Designed and Developed by hellobhargav.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
